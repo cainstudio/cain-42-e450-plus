@@ -1,0 +1,129 @@
+{
+ "ok": true,
+ "checks": [
+  {
+   "site": "cainstudio",
+   "path": "/sel1.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/e450m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/sel1-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "cainstudio",
+   "path": "/proof/bundle/e450m-selection-ledger-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/sel1.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/e450m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/sel1-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "mcpgate",
+   "path": "/proof/bundle/e450m-selection-ledger-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/sel1.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/e450m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/sel1-tamper.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "clawx",
+   "path": "/evidence/e450m-selection-ledger-2026-11-27/MANIFEST.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/sel1.html",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/e450m-snapshot.json",
+   "status": 200,
+   "ok": true
+  },
+  {
+   "site": "huggingface",
+   "path": "/sel1-tamper.json",
+   "status": 200,
+   "ok": true
+  }
+ ],
+ "homepages": {
+  "cainstudio": {
+   "present": true,
+   "seal": "682",
+   "rank": 1
+  },
+  "mcpgate": {
+   "present": true,
+   "seal": "682",
+   "rank": 1
+  },
+  "clawx": {
+   "present": true,
+   "seal": "682",
+   "rank": 1
+  },
+  "huggingface": {
+   "present": true,
+   "seal": "682",
+   "rank": 0
+  }
+ },
+ "portal": [
+  {
+   "evolution": "E450M",
+   "title": "selection ledger",
+   "win": "Four sealed selection studies re-verified from clean copies (4/4) and synthesized: no change to the promotion rule improved on the best arm by >= +0.10 on both salts (max +0.000 primary, +0.000 replication; 0 violations). The binding constraint is the evidence",
+   "url": "https://clawx.click/evidence/e450m-selection-ledger-2026-11-27/",
+   "seal": "OMEGA-000000682",
+   "seal_number": 682,
+   "verdict": "ALLOWED",
+   "date": "2026-11-27"
+  }
+ ]
+}

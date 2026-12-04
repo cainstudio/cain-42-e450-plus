@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS schema\nPASS status line\nPASS manifest\nPASS manifest label\nPASS salt commitment\nPASS manifest signature\nPASS file hashes \u00b7 13 files\nPASS merkle root\nPASS no model calls\nPASS 8 records per salt\nPASS unsigned never accepted\nPASS signed accepted 8/8\nPASS all attacks rejected\nPASS each kind rejected 8/8\nPASS replication\nPASS H1 supported\nPASS H2 supported\nPASS H3 supported\nPASS H4 supported\nPASS H5 supported\nPASS verdict recompute \u00b7 COLONY_VOTE_RECEIPT_SUPPORTED\nPASS external review blocked\nPASS engine source withheld \u00b7 []\n\n23/23 checks passed\nRecord-level verification: the receipt engine is not re-executed (source withheld).\nAGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}

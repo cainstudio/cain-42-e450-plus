@@ -1,0 +1,5 @@
+{
+ "returncode": 0,
+ "output": "PASS  manifest_signature  177bf50d9229b44e (self-generated)\nPASS  file_hashes  16 files\nPASS  merkle_root  13d63e9dfc7991f6\nPASS  record_label  SEL-1\nPASS  cited_manifests  E422-X: sig=True merkle=True rc=0; E436-D: sig=True merkle=True rc=0; E443-M: sig=True merkle=True rc=0; E445-M: sig=True merkle=True rc=0\nPASS  gaps_recomputed  8 rows\nPASS  law_recomputed  max improvement +0.000 / +0.000; violations 0\nPASS  falsifier_present  Any tested rule change that beats the best arm by >= +0.10 on the primary salt A\nPASS  law_statement_bound  the law statement hash is bound in the manifest headline\nPASS  headline_matches_record  the manifest headline is the record's\nPASS  row_chain  8 rows\nPASS  cited_verifier_hashes  each recorded verifier SHA-256 matches the cited copy\nPASS  no_models_no_spend  0 model calls, $0\n\n13/13 checks passed \u00b7 AGI: NOT ESTABLISHED \u00b7 RSI: EXPERIMENTAL",
+ "passed": true
+}
