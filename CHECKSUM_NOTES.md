@@ -1,0 +1,37 @@
+# Checksum notes
+
+Checked 16 December 2026 at commit `fa69440`, as part of an internal check of every checksum list in the public CAIN-42 repositories.
+
+Some checksum lists here name files that are not in this repository, or whose contents differ from the listed checksum. The lists and the files have been left exactly as they were. This note only records the differences.
+
+| | Entries |
+|---|---:|
+| Entries in all checksum lists | 1,238 |
+| Present here, but different from the listed checksum | 0 |
+| Not in this repository; identical copy in another public CAIN-42 repository | 216 |
+| Not in any public CAIN-42 repository | 0 |
+
+## Listed files that are not here
+
+| List | Copy in another public repository | No public copy |
+|---|---:|---:|
+| `e450m/bundle/cited/E422-X/MANIFEST.json` | 31 | 0 |
+| `e450m/bundle/cited/E436-D/MANIFEST.json` | 22 | 0 |
+| `e450m/bundle/cited/E443-M/MANIFEST.json` | 26 | 0 |
+| `e450m/bundle/cited/E445-M/MANIFEST.json` | 26 | 0 |
+| `e450m/cited/E422-X/MANIFEST.json` | 31 | 0 |
+| `e450m/cited/E436-D/MANIFEST.json` | 22 | 0 |
+| `e450m/cited/E443-M/MANIFEST.json` | 26 | 0 |
+| `e450m/cited/E445-M/MANIFEST.json` | 26 | 0 |
+| `e450n/bundle/E450N_MANIFEST.json` | 1 | 0 |
+| `e450n/bundle/MANIFEST.json` | 1 | 0 |
+| `e452n/bundle/E452N_MANIFEST.json` | 1 | 0 |
+| `e452n/bundle/MANIFEST.json` | 1 | 0 |
+| `e454n/bundle/E454N_MANIFEST.json` | 1 | 0 |
+| `e454n/bundle/MANIFEST.json` | 1 | 0 |
+
+Every entry, with its full checksum and the location of any public copy, is in [`CHECKSUM_GAPS.csv`](CHECKSUM_GAPS.csv).
+
+## Limits of this check
+
+It compares checksums only. It does not test whether any result is correct, and archives such as `.zip` files were not opened. The private archive was searched by file name, so a renamed copy could have been missed. It was run by the project itself and is not an external review.
